@@ -1,0 +1,15 @@
+# FastAPI and web server
+fastapi
+uvicorn[standard]
+
+# Machine Learning
+scikit-learn
+
+# Message Broker
+kafka-python
+
+# Database
+pymongo
+
+# Environment variables
+python-dotenv
